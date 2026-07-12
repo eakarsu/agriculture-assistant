@@ -1,0 +1,30 @@
+{
+  "id": "agriculture-assistant",
+  "title": "Agriculture Assistant App",
+  "industry": "Agriculture & Natural Resources",
+  "industryId": "agriculture-natural-resources",
+  "specialization": "Agriculture Assistant",
+  "sourcePlatformGroup": "agriculture-resources-platform",
+  "sources": [
+    "AIAgricultureAssistant",
+    "AIBeekeepingApiary",
+    "AIMiningOperationsOptimizer",
+    "ai-low-pesticide-agriculture"
+  ],
+  "featureCount": 278,
+  "candidateFeatureCount": 408,
+  "eliminatedSimilarFeatures": 130,
+  "evidenceCount": 765,
+  "aiPageCount": 17,
+  "sourceAIPageCount": 17,
+  "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
+  "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
+  "database": "database.sqlite",
+  "databaseSeed": {
+    "seededProjects": 3,
+    "seededTables": 51,
+    "seededRows": 852
+  },
+  "visibleFeatureCount": 88,
+  "featureVisibilityMode": "seeded-or-ai"
+}
