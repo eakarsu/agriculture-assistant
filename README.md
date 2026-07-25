@@ -3,7 +3,7 @@
 Industry: **Agriculture & Natural Resources**  
 Specialization: **Agriculture Assistant**
 
-This standalone application consolidates source-backed capabilities into 289 optimized features, including 75 visible data-backed or AI-enabled views. Its public demo SQLite database contains 566 sanitized source rows across 37 imported tables and 120 operational workflow records.
+This standalone application consolidates source-backed capabilities into 318 optimized features, including 114 visible data-backed or AI-enabled views. Its public demo SQLite database contains 566 sanitized source rows across 37 imported tables and 120 operational workflow records.
 
 ## Run locally
 

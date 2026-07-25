@@ -132,11 +132,42 @@
   {
     "name": "AI Beekeeper Mentor",
     "canonicalKey": "ai beekeeper mentor",
-    "aliases": [
-      "AI Beekeeper Mentor Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/beekeeper-mentor"
+    ],
+    "sourceProjects": [
+      "AIBeekeepingApiary"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/pages/AIBeekeeperMentorPage.js",
+        "route": "/ai/beekeeper-mentor",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/components/Sidebar.js:60",
+        "route": "",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
+    "name": "AI Beekeeper Mentor Page",
+    "canonicalKey": "ai beekeeper mentor",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -150,13 +181,6 @@
     ],
     "evidence": [
       {
-        "kind": "navigation",
-        "sourceProject": "AIBeekeepingApiary",
-        "path": "frontend/src/components/Sidebar.js:60",
-        "route": "",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
-      {
         "kind": "page",
         "sourceProject": "AIBeekeepingApiary",
         "path": "frontend/src/pages/AIBeekeeperMentorPage.js",
@@ -168,11 +192,42 @@
   {
     "name": "AI Beekeeper Schedule",
     "canonicalKey": "ai beekeeper schedule",
-    "aliases": [
-      "AI Beekeeper Schedule Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/beekeeper-schedule"
+    ],
+    "sourceProjects": [
+      "AIBeekeepingApiary"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/pages/AIBeekeeperSchedulePage.js",
+        "route": "/ai/beekeeper-schedule",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/components/Sidebar.js:54",
+        "route": "",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
+    "name": "AI Beekeeper Schedule Page",
+    "canonicalKey": "ai beekeeper schedule",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -186,13 +241,6 @@
     ],
     "evidence": [
       {
-        "kind": "navigation",
-        "sourceProject": "AIBeekeepingApiary",
-        "path": "frontend/src/components/Sidebar.js:54",
-        "route": "",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
-      {
         "kind": "page",
         "sourceProject": "AIBeekeepingApiary",
         "path": "frontend/src/pages/AIBeekeeperSchedulePage.js",
@@ -204,11 +252,42 @@
   {
     "name": "AI Customer Quote",
     "canonicalKey": "ai customer quote",
-    "aliases": [
-      "AI Customer Quote Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/customer-quote"
+    ],
+    "sourceProjects": [
+      "AIBeekeepingApiary"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/pages/AICustomerQuotePage.js",
+        "route": "/ai/customer-quote",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/components/Sidebar.js:51",
+        "route": "",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
+    "name": "AI Customer Quote Page",
+    "canonicalKey": "ai customer quote",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -221,13 +300,6 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIBeekeepingApiary",
-        "path": "frontend/src/components/Sidebar.js:51",
-        "route": "",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
       {
         "kind": "page",
         "sourceProject": "AIBeekeepingApiary",
@@ -268,9 +340,12 @@
     "canonicalKey": "ai disease outbreak summary",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "navigation"
     ],
-    "routes": [],
+    "routes": [
+      "/ai/disease-outbreak-summary"
+    ],
     "sourceProjects": [
       "AIBeekeepingApiary"
     ],
@@ -278,6 +353,13 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/pages/AIDiseaseOutbreakPage.js",
+        "route": "/ai/disease-outbreak-summary",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "navigation",
         "sourceProject": "AIBeekeepingApiary",
@@ -290,11 +372,42 @@
   {
     "name": "AI Equipment Prognostic",
     "canonicalKey": "ai equipment prognostic",
-    "aliases": [
-      "AI Equipment Prognostic Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/equipment-prognostic"
+    ],
+    "sourceProjects": [
+      "AIBeekeepingApiary"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/pages/AIEquipmentPrognosticPage.js",
+        "route": "/ai/equipment-prognostic",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/components/Sidebar.js:57",
+        "route": "",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
+    "name": "AI Equipment Prognostic Page",
+    "canonicalKey": "ai equipment prognostic",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -308,13 +421,6 @@
     ],
     "evidence": [
       {
-        "kind": "navigation",
-        "sourceProject": "AIBeekeepingApiary",
-        "path": "frontend/src/components/Sidebar.js:57",
-        "route": "",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
-      {
         "kind": "page",
         "sourceProject": "AIBeekeepingApiary",
         "path": "frontend/src/pages/AIEquipmentPrognosticPage.js",
@@ -324,13 +430,78 @@
     ]
   },
   {
+    "name": "AI Executive Brief",
+    "canonicalKey": "ai brief executive",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/executive-brief"
+    ],
+    "sourceProjects": [
+      "AIBeekeepingApiary"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/pages/AIExecutiveBriefPage.js",
+        "route": "/ai/executive-brief",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/components/Sidebar.js:48",
+        "route": "",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
     "name": "AI Foraging Optimizer",
     "canonicalKey": "ai foraging optimizer",
-    "aliases": [
-      "AI Foraging Optimizer Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/foraging-optimizer"
+    ],
+    "sourceProjects": [
+      "AIBeekeepingApiary"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/pages/AIForagingOptimizerPage.js",
+        "route": "/ai/foraging-optimizer",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/components/Sidebar.js:59",
+        "route": "",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
+    "name": "AI Foraging Optimizer Page",
+    "canonicalKey": "ai foraging optimizer",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -344,13 +515,6 @@
     ],
     "evidence": [
       {
-        "kind": "navigation",
-        "sourceProject": "AIBeekeepingApiary",
-        "path": "frontend/src/components/Sidebar.js:59",
-        "route": "",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
-      {
         "kind": "page",
         "sourceProject": "AIBeekeepingApiary",
         "path": "frontend/src/pages/AIForagingOptimizerPage.js",
@@ -362,11 +526,42 @@
   {
     "name": "AI Harvest Forecast",
     "canonicalKey": "ai forecast harvest",
-    "aliases": [
-      "AI Harvest Forecast Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/harvest-forecast"
+    ],
+    "sourceProjects": [
+      "AIBeekeepingApiary"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/pages/AIHarvestForecastPage.js",
+        "route": "/ai/harvest-forecast",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/components/Sidebar.js:50",
+        "route": "",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
+    "name": "AI Harvest Forecast Page",
+    "canonicalKey": "ai forecast harvest",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -380,13 +575,6 @@
     ],
     "evidence": [
       {
-        "kind": "navigation",
-        "sourceProject": "AIBeekeepingApiary",
-        "path": "frontend/src/components/Sidebar.js:50",
-        "route": "",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
-      {
         "kind": "page",
         "sourceProject": "AIBeekeepingApiary",
         "path": "frontend/src/pages/AIHarvestForecastPage.js",
@@ -398,11 +586,42 @@
   {
     "name": "AI Hive Acoustic Anomaly",
     "canonicalKey": "acoustic ai anomaly hive",
-    "aliases": [
-      "AI Hive Acoustic Anomaly Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/hive-acoustic-anomaly"
+    ],
+    "sourceProjects": [
+      "AIBeekeepingApiary"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/pages/AIHiveAcousticAnomalyPage.js",
+        "route": "/ai/hive-acoustic-anomaly",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/components/Sidebar.js:64",
+        "route": "",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
+    "name": "AI Hive Acoustic Anomaly Page",
+    "canonicalKey": "acoustic ai anomaly hive",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -415,13 +634,6 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIBeekeepingApiary",
-        "path": "frontend/src/components/Sidebar.js:64",
-        "route": "",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
       {
         "kind": "page",
         "sourceProject": "AIBeekeepingApiary",
@@ -462,9 +674,12 @@
     "canonicalKey": "ai hive strength trend",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "navigation"
     ],
-    "routes": [],
+    "routes": [
+      "/ai/hive-strength-trend"
+    ],
     "sourceProjects": [
       "AIBeekeepingApiary"
     ],
@@ -472,6 +687,13 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/pages/AIHiveStrengthPage.js",
+        "route": "/ai/hive-strength-trend",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "navigation",
         "sourceProject": "AIBeekeepingApiary",
@@ -520,11 +742,42 @@
   {
     "name": "AI Plant Source Map",
     "canonicalKey": "ai map plant source",
-    "aliases": [
-      "AI Plant Source Map Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/plant-source-map"
+    ],
+    "sourceProjects": [
+      "AIBeekeepingApiary"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/pages/AIPlantSourceMapPage.js",
+        "route": "/ai/plant-source-map",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/components/Sidebar.js:55",
+        "route": "",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
+    "name": "AI Plant Source Map Page",
+    "canonicalKey": "ai map plant source",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -537,13 +790,6 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIBeekeepingApiary",
-        "path": "frontend/src/components/Sidebar.js:55",
-        "route": "",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
       {
         "kind": "page",
         "sourceProject": "AIBeekeepingApiary",
@@ -584,9 +830,12 @@
     "canonicalKey": "ai plan pollination route",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "navigation"
     ],
-    "routes": [],
+    "routes": [
+      "/ai/pollination-route-plan"
+    ],
     "sourceProjects": [
       "AIBeekeepingApiary"
     ],
@@ -594,6 +843,13 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/pages/AIPollinationRoutePage.js",
+        "route": "/ai/pollination-route-plan",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "navigation",
         "sourceProject": "AIBeekeepingApiary",
@@ -606,11 +862,42 @@
   {
     "name": "AI Queen Health Assess",
     "canonicalKey": "ai assess health queen",
-    "aliases": [
-      "AI Queen Health Assess Page"
-    ],
+    "aliases": [],
     "kinds": [
-      "navigation",
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/queen-health-assess"
+    ],
+    "sourceProjects": [
+      "AIBeekeepingApiary"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/pages/AIQueenHealthAssessPage.js",
+        "route": "/ai/queen-health-assess",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/components/Sidebar.js:66",
+        "route": "",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
+    "name": "AI Queen Health Assess Page",
+    "canonicalKey": "ai assess health queen",
+    "aliases": [],
+    "kinds": [
       "page"
     ],
     "routes": [
@@ -623,13 +910,6 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
-      {
-        "kind": "navigation",
-        "sourceProject": "AIBeekeepingApiary",
-        "path": "frontend/src/components/Sidebar.js:66",
-        "route": "",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
       {
         "kind": "page",
         "sourceProject": "AIBeekeepingApiary",
@@ -644,9 +924,12 @@
     "canonicalKey": "ai from queen sound status",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "navigation"
     ],
-    "routes": [],
+    "routes": [
+      "/ai/queen-status-from-sound"
+    ],
     "sourceProjects": [
       "AIBeekeepingApiary"
     ],
@@ -654,6 +937,13 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/pages/AIQueenStatusPage.js",
+        "route": "/ai/queen-status-from-sound",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "navigation",
         "sourceProject": "AIBeekeepingApiary",
@@ -690,6 +980,66 @@
     ]
   },
   {
+    "name": "AI Results Page",
+    "canonicalKey": "ai result",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/AIResultsPage"
+    ],
+    "sourceProjects": [
+      "AIAgricultureAssistant"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAgricultureAssistant",
+        "path": "frontend/src/pages/AIResultsPage.jsx",
+        "route": "/AIResultsPage",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
+    "name": "AI Supply Resupply Plan",
+    "canonicalKey": "ai plan resupply supply",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/supply-resupply-plan"
+    ],
+    "sourceProjects": [
+      "AIBeekeepingApiary"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/pages/AISupplyResupplyPage.js",
+        "route": "/ai/supply-resupply-plan",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/components/Sidebar.js:53",
+        "route": "",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
     "name": "AI Swarm Risk Page",
     "canonicalKey": "ai risk swarm",
     "aliases": [],
@@ -720,9 +1070,12 @@
     "canonicalKey": "ai predict risk swarm",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "navigation"
     ],
-    "routes": [],
+    "routes": [
+      "/ai/swarm-risk-predict"
+    ],
     "sourceProjects": [
       "AIBeekeepingApiary"
     ],
@@ -730,6 +1083,13 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/pages/AISwarmRiskPage.js",
+        "route": "/ai/swarm-risk-predict",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "navigation",
         "sourceProject": "AIBeekeepingApiary",
@@ -744,9 +1104,12 @@
     "canonicalKey": "ai analyze efficacy treatment",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "navigation"
     ],
-    "routes": [],
+    "routes": [
+      "/ai/treatment-efficacy-analyze"
+    ],
     "sourceProjects": [
       "AIBeekeepingApiary"
     ],
@@ -754,6 +1117,13 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/pages/AITreatmentEfficacyPage.js",
+        "route": "/ai/treatment-efficacy-analyze",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "navigation",
         "sourceProject": "AIBeekeepingApiary",
@@ -826,6 +1196,32 @@
     ]
   },
   {
+    "name": "AI Varroa Risk Score Pre Count",
+    "canonicalKey": "ai count pre risk score varroa",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/varroa-risk-score"
+    ],
+    "sourceProjects": [
+      "AIBeekeepingApiary"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/pages/AIVarroaRiskScorePage.js",
+        "route": "/ai/varroa-risk-score",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
     "name": "AI Varroa Treatment Page",
     "canonicalKey": "ai treatment varroa",
     "aliases": [],
@@ -856,9 +1252,12 @@
     "canonicalKey": "ai recommend treatment varroa",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "navigation"
     ],
-    "routes": [],
+    "routes": [
+      "/ai/varroa-treatment-recommend"
+    ],
     "sourceProjects": [
       "AIBeekeepingApiary"
     ],
@@ -866,6 +1265,13 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/pages/AIVarroaTreatmentPage.js",
+        "route": "/ai/varroa-treatment-recommend",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "navigation",
         "sourceProject": "AIBeekeepingApiary",
@@ -876,13 +1282,16 @@
     ]
   },
   {
-    "name": "AI Weather Impact Brief",
-    "canonicalKey": "ai brief impact weather",
+    "name": "AI Vendor Quote Compare",
+    "canonicalKey": "ai compare quote vendor",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "navigation"
     ],
-    "routes": [],
+    "routes": [
+      "/ai/vendor-quote-compare"
+    ],
     "sourceProjects": [
       "AIBeekeepingApiary"
     ],
@@ -890,6 +1299,47 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/pages/AIVendorQuoteComparePage.js",
+        "route": "/ai/vendor-quote-compare",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/components/Sidebar.js:58",
+        "route": "",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
+    "name": "AI Weather Impact Brief",
+    "canonicalKey": "ai brief impact weather",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "navigation"
+    ],
+    "routes": [
+      "/ai/weather-impact-brief"
+    ],
+    "sourceProjects": [
+      "AIBeekeepingApiary"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/pages/AIWeatherImpactPage.js",
+        "route": "/ai/weather-impact-brief",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "navigation",
         "sourceProject": "AIBeekeepingApiary",
@@ -1067,18 +1517,15 @@
       "api"
     ],
     "routes": [
-      "/:id/analyze",
-      "/analyze"
+      "/:id/analyze"
     ],
     "sourceProjects": [
       "AIAgricultureAssistant",
-      "AIFisheriesAquacultureManager",
       "AIMiningOperationsOptimizer",
       "AIYieldPredictionMarketIntel"
     ],
     "consolidatedFromApps": [
       "agriculture-natural-resources/agriculture-assistant",
-      "agriculture-natural-resources/aquaculture-fish-farm",
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
@@ -1130,34 +1577,6 @@
         "path": "backend/src/routes/workforce.js:46",
         "route": "/:id/analyze",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIFisheriesAquacultureManager",
-        "path": "server/routes/fishStock.js:70",
-        "route": "/:id/analyze",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIFisheriesAquacultureManager",
-        "path": "server/routes/growthAnalysis.js:70",
-        "route": "/:id/analyze",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIFisheriesAquacultureManager",
-        "path": "server/routes/waterQuality.js:70",
-        "route": "/:id/analyze",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIFisheriesAquacultureManager",
-        "path": "server/routes/weatherAnalysis.js:43",
-        "route": "/analyze",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       },
       {
         "kind": "api",
@@ -1715,16 +2134,15 @@
   {
     "name": "Carbon Footprint",
     "canonicalKey": "carbon footprint",
-    "aliases": [
-      "Carbon Footprint Page"
-    ],
+    "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
-      "/CarbonFootprintPage",
       "/ai/carbon-footprint",
+      "/ai/carbon-footprint?tool=carbon-footprint",
       "/carbon-footprint"
     ],
     "sourceProjects": [
@@ -1734,6 +2152,13 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAgricultureAssistant",
+        "path": "frontend/src/pages/CarbonFootprintPage.jsx:58",
+        "route": "/ai/carbon-footprint?tool=carbon-footprint",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIAgricultureAssistant",
@@ -1754,7 +2179,26 @@
         "path": "frontend/src/pages/Dashboard.jsx:37",
         "route": "/ai/carbon-footprint",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
+      }
+    ]
+  },
+  {
+    "name": "Carbon Footprint Page",
+    "canonicalKey": "carbon footprint",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CarbonFootprintPage"
+    ],
+    "sourceProjects": [
+      "AIAgricultureAssistant"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
       {
         "kind": "page",
         "sourceProject": "AIAgricultureAssistant",
@@ -2104,6 +2548,32 @@
     ]
   },
   {
+    "name": "Comprehensive Field Summary",
+    "canonicalKey": "comprehensive field summary",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-center?tool=field-summary"
+    ],
+    "sourceProjects": [
+      "ai-low-pesticide-agriculture"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "ai-low-pesticide-agriculture",
+        "path": "frontend/src/components/AICenter.tsx:66",
+        "route": "/ai-center?tool=field-summary",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
     "name": "Contact",
     "canonicalKey": "contact",
     "aliases": [
@@ -2280,6 +2750,7 @@
     "canonicalKey": "analysis cost",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "model",
       "page"
     ],
@@ -2294,6 +2765,13 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMiningOperationsOptimizer",
+        "path": "frontend/src/pages/CostAnalysis.js:1",
+        "route": "/CostAnalysis",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "model",
         "sourceProject": "AIMiningOperationsOptimizer",
@@ -2336,9 +2814,11 @@
     "canonicalKey": "cost optimize",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/AIToolsPage?tool=cost-optimize",
       "/cost-optimize"
     ],
     "sourceProjects": [
@@ -2348,6 +2828,13 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMiningOperationsOptimizer",
+        "path": "frontend/src/pages/AIToolsPage.js:39",
+        "route": "/AIToolsPage?tool=cost-optimize",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMiningOperationsOptimizer",
@@ -2410,16 +2897,15 @@
   {
     "name": "Crop Rotation",
     "canonicalKey": "crop rotation",
-    "aliases": [
-      "Crop Rotation Page"
-    ],
+    "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
-      "/CropRotationPage",
       "/ai/crop-rotation",
+      "/ai/crop-rotation?tool=crop-rotation",
       "/audit/crop-rotation",
       "/crop-rotation"
     ],
@@ -2431,6 +2917,13 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAgricultureAssistant",
+        "path": "frontend/src/pages/CropRotationPage.jsx:46",
+        "route": "/ai/crop-rotation?tool=crop-rotation",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIAgricultureAssistant",
@@ -2465,7 +2958,26 @@
         "path": "frontend/src/components/Layout.tsx:42",
         "route": "/audit/crop-rotation",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
+      }
+    ]
+  },
+  {
+    "name": "Crop Rotation Page",
+    "canonicalKey": "crop rotation",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CropRotationPage"
+    ],
+    "sourceProjects": [
+      "AIAgricultureAssistant"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
       {
         "kind": "page",
         "sourceProject": "AIAgricultureAssistant",
@@ -2949,9 +3461,11 @@
     "canonicalKey": "drone ingest survey",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/AIToolsPage?tool=drone-survey-ingest",
       "/drone-survey-ingest"
     ],
     "sourceProjects": [
@@ -2961,6 +3475,13 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMiningOperationsOptimizer",
+        "path": "frontend/src/pages/AIToolsPage.js:114",
+        "route": "/AIToolsPage?tool=drone-survey-ingest",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMiningOperationsOptimizer",
@@ -3124,9 +3645,11 @@
     "canonicalKey": "environmental risk",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/AIToolsPage?tool=environmental-risk",
       "/environmental-risk"
     ],
     "sourceProjects": [
@@ -3136,6 +3659,13 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMiningOperationsOptimizer",
+        "path": "frontend/src/pages/AIToolsPage.js:49",
+        "route": "/AIToolsPage?tool=environmental-risk",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMiningOperationsOptimizer",
@@ -3284,9 +3814,11 @@
     "canonicalKey": "equipment failure predict",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/AIToolsPage?tool=equipment-failure-predict",
       "/equipment-failure-predict"
     ],
     "sourceProjects": [
@@ -3296,6 +3828,13 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMiningOperationsOptimizer",
+        "path": "frontend/src/pages/AIToolsPage.js:18",
+        "route": "/AIToolsPage?tool=equipment-failure-predict",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMiningOperationsOptimizer",
@@ -3369,6 +3908,32 @@
         "sourceProject": "AIMiningOperationsOptimizer",
         "path": "backend/src/routes/analytics.js:64",
         "route": "/equipment-status",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Equipment Utilization",
+    "canonicalKey": "equipment utilization",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/EquipmentPage"
+    ],
+    "sourceProjects": [
+      "AIMiningOperationsOptimizer"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMiningOperationsOptimizer",
+        "path": "frontend/src/pages/EquipmentPage.js:1",
+        "route": "/EquipmentPage",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
     ]
@@ -3544,16 +4109,15 @@
   {
     "name": "Farm Chat",
     "canonicalKey": "chat farm",
-    "aliases": [
-      "Farm Chat Page"
-    ],
+    "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
-      "/FarmChatPage",
       "/ai/farm-chat",
+      "/ai/farm-chat?tool=farm-chat",
       "/farm-chat"
     ],
     "sourceProjects": [
@@ -3563,6 +4127,13 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAgricultureAssistant",
+        "path": "frontend/src/pages/FarmChatPage.jsx:157",
+        "route": "/ai/farm-chat?tool=farm-chat",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIAgricultureAssistant",
@@ -3583,7 +4154,26 @@
         "path": "frontend/src/pages/Dashboard.jsx:36",
         "route": "/ai/farm-chat",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
+      }
+    ]
+  },
+  {
+    "name": "Farm Chat Page",
+    "canonicalKey": "chat farm",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/FarmChatPage"
+    ],
+    "sourceProjects": [
+      "AIAgricultureAssistant"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
       {
         "kind": "page",
         "sourceProject": "AIAgricultureAssistant",
@@ -3895,9 +4485,11 @@
     "canonicalKey": "find subsidy",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai/subsidies?tool=find-subsidies",
       "/find-subsidies"
     ],
     "sourceProjects": [
@@ -3907,6 +4499,13 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAgricultureAssistant",
+        "path": "frontend/src/pages/SubsidiesPage.jsx:50",
+        "route": "/ai/subsidies?tool=find-subsidies",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIAgricultureAssistant",
@@ -5076,9 +5675,11 @@
     "canonicalKey": "geology interpret",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/AIToolsPage?tool=geology-interpret",
       "/geology-interpret"
     ],
     "sourceProjects": [
@@ -5088,6 +5689,13 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMiningOperationsOptimizer",
+        "path": "frontend/src/pages/AIToolsPage.js:59",
+        "route": "/AIToolsPage?tool=geology-interpret",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMiningOperationsOptimizer",
@@ -5174,9 +5782,11 @@
     "canonicalKey": "gps telematic",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/AIToolsPage?tool=gps-telematics",
       "/gps-telematics"
     ],
     "sourceProjects": [
@@ -5186,6 +5796,13 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMiningOperationsOptimizer",
+        "path": "frontend/src/pages/AIToolsPage.js:103",
+        "route": "/AIToolsPage?tool=gps-telematics",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMiningOperationsOptimizer",
@@ -7038,6 +7655,32 @@
     ]
   },
   {
+    "name": "Mine To Mill Coord",
+    "canonicalKey": "coord mill mine to",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/AIToolsPage?tool=mine-to-mill"
+    ],
+    "sourceProjects": [
+      "AIMiningOperationsOptimizer"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMiningOperationsOptimizer",
+        "path": "frontend/src/pages/AIToolsPage.js:70",
+        "route": "/AIToolsPage?tool=mine-to-mill",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
     "name": "Multi Tenant Farms",
     "canonicalKey": "farm multi tenant",
     "aliases": [],
@@ -7358,6 +8001,32 @@
     ]
   },
   {
+    "name": "Ore Grade Prediction",
+    "canonicalKey": "grade ore prediction",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/OreGrades"
+    ],
+    "sourceProjects": [
+      "AIMiningOperationsOptimizer"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMiningOperationsOptimizer",
+        "path": "frontend/src/pages/OreGrades.js:1",
+        "route": "/OreGrades",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
     "name": "Ore Grade Trend",
     "canonicalKey": "grade ore trend",
     "aliases": [],
@@ -7494,16 +8163,15 @@
   {
     "name": "Pest Forecast",
     "canonicalKey": "forecast pest",
-    "aliases": [
-      "Pest Forecast Page"
-    ],
+    "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
-      "/PestForecastPage",
       "/ai/pest-forecast",
+      "/ai/pest-forecast?tool=pest-forecast",
       "/pest-forecast"
     ],
     "sourceProjects": [
@@ -7513,6 +8181,13 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAgricultureAssistant",
+        "path": "frontend/src/pages/PestForecastPage.jsx:53",
+        "route": "/ai/pest-forecast?tool=pest-forecast",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIAgricultureAssistant",
@@ -7533,12 +8208,57 @@
         "path": "frontend/src/pages/Dashboard.jsx:34",
         "route": "/ai/pest-forecast",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
+      }
+    ]
+  },
+  {
+    "name": "Pest Forecast Page",
+    "canonicalKey": "forecast pest",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/PestForecastPage"
+    ],
+    "sourceProjects": [
+      "AIAgricultureAssistant"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
       {
         "kind": "page",
         "sourceProject": "AIAgricultureAssistant",
         "path": "frontend/src/pages/PestForecastPage.jsx",
         "route": "/PestForecastPage",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Pest Pattern Analysis",
+    "canonicalKey": "analysis pattern pest",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-center?tool=pest-analysis"
+    ],
+    "sourceProjects": [
+      "ai-low-pesticide-agriculture"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "ai-low-pesticide-agriculture",
+        "path": "frontend/src/components/AICenter.tsx:17",
+        "route": "/ai-center?tool=pest-analysis",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
     ]
@@ -8126,13 +8846,41 @@
     ]
   },
   {
+    "name": "Production Analytics",
+    "canonicalKey": "analytic production",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ProductionLogs"
+    ],
+    "sourceProjects": [
+      "AIMiningOperationsOptimizer"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMiningOperationsOptimizer",
+        "path": "frontend/src/pages/ProductionLogs.js:1",
+        "route": "/ProductionLogs",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
     "name": "Production Forecast",
     "canonicalKey": "forecast production",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/AIToolsPage?tool=production-forecast",
       "/production-forecast"
     ],
     "sourceProjects": [
@@ -8142,6 +8890,13 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMiningOperationsOptimizer",
+        "path": "frontend/src/pages/AIToolsPage.js:7",
+        "route": "/AIToolsPage?tool=production-forecast",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMiningOperationsOptimizer",
@@ -8666,9 +9421,11 @@
     "canonicalKey": "incident regulatory report",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/AIToolsPage?tool=regulatory-incident-report",
       "/regulatory-incident-report"
     ],
     "sourceProjects": [
@@ -8678,6 +9435,13 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMiningOperationsOptimizer",
+        "path": "frontend/src/pages/AIToolsPage.js:92",
+        "route": "/AIToolsPage?tool=regulatory-incident-report",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMiningOperationsOptimizer",
@@ -9293,9 +10057,11 @@
     "canonicalKey": "anomaly detect safety",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/AIToolsPage?tool=safety-anomaly-detect",
       "/safety-anomaly-detect"
     ],
     "sourceProjects": [
@@ -9305,6 +10071,13 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMiningOperationsOptimizer",
+        "path": "frontend/src/pages/AIToolsPage.js:82",
+        "route": "/AIToolsPage?tool=safety-anomaly-detect",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMiningOperationsOptimizer",
@@ -9411,13 +10184,41 @@
     ]
   },
   {
+    "name": "Safety Monitoring",
+    "canonicalKey": "monitoring safety",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/SafetyIncidents"
+    ],
+    "sourceProjects": [
+      "AIMiningOperationsOptimizer"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMiningOperationsOptimizer",
+        "path": "frontend/src/pages/SafetyIncidents.js:1",
+        "route": "/SafetyIncidents",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
     "name": "Safety Risk Assess",
     "canonicalKey": "assess risk safety",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/AIToolsPage?tool=safety-risk-assess",
       "/safety-risk-assess"
     ],
     "sourceProjects": [
@@ -9427,6 +10228,13 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMiningOperationsOptimizer",
+        "path": "frontend/src/pages/AIToolsPage.js:28",
+        "route": "/AIToolsPage?tool=safety-risk-assess",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIMiningOperationsOptimizer",
@@ -9946,27 +10754,31 @@
   {
     "name": "Soil Amendment",
     "canonicalKey": "amendment soil",
-    "aliases": [
-      "Soil Amendment Page"
-    ],
+    "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
-      "/SoilAmendmentPage",
       "/ai/soil-amendment",
+      "/ai/soil-amendment?tool=soil-amendment",
       "/soil-amendment"
     ],
     "sourceProjects": [
-      "AIAgricultureAssistant",
-      "AIYieldPredictionMarketIntel"
+      "AIAgricultureAssistant"
     ],
     "consolidatedFromApps": [
-      "agriculture-natural-resources/agriculture-assistant",
-      "agriculture-natural-resources/mineral-exploration-geology"
+      "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAgricultureAssistant",
+        "path": "frontend/src/pages/SoilAmendmentPage.jsx:63",
+        "route": "/ai/soil-amendment?tool=soil-amendment",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIAgricultureAssistant",
@@ -9987,27 +10799,6 @@
         "path": "frontend/src/pages/Dashboard.jsx:40",
         "route": "/ai/soil-amendment",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAgricultureAssistant",
-        "path": "frontend/src/pages/SoilAmendmentPage.jsx",
-        "route": "/SoilAmendmentPage",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIYieldPredictionMarketIntel",
-        "path": "backend/src/routes/ai.js:84",
-        "route": "/soil-amendment",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIYieldPredictionMarketIntel",
-        "path": "frontend/src/App.js:70",
-        "route": "/ai/soil-amendment",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
   },
@@ -10545,6 +11336,32 @@
         "sourceProject": "AIBeekeepingApiary",
         "path": "frontend/src/pages/TreatmentLabelsPage.js",
         "route": "/TreatmentLabelsPage",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Treatment Plan Generator",
+    "canonicalKey": "generator plan treatment",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-center?tool=treatment-plan"
+    ],
+    "sourceProjects": [
+      "ai-low-pesticide-agriculture"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "ai-low-pesticide-agriculture",
+        "path": "frontend/src/components/AICenter.tsx:50",
+        "route": "/ai-center?tool=treatment-plan",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
     ]
@@ -11155,16 +11972,15 @@
   {
     "name": "Weather Risk Alert",
     "canonicalKey": "alert risk weather",
-    "aliases": [
-      "Weather Risk Alert Page"
-    ],
+    "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
-      "/WeatherRiskAlertPage",
       "/ai/weather-risk-alert",
+      "/ai/weather-risk-alert?tool=weather-risk-alert",
       "/weather-risk-alert"
     ],
     "sourceProjects": [
@@ -11174,6 +11990,13 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAgricultureAssistant",
+        "path": "frontend/src/pages/WeatherRiskAlertPage.jsx:66",
+        "route": "/ai/weather-risk-alert?tool=weather-risk-alert",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIAgricultureAssistant",
@@ -11194,7 +12017,26 @@
         "path": "frontend/src/pages/Dashboard.jsx:39",
         "route": "/ai/weather-risk-alert",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
+      }
+    ]
+  },
+  {
+    "name": "Weather Risk Alert Page",
+    "canonicalKey": "alert risk weather",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/WeatherRiskAlertPage"
+    ],
+    "sourceProjects": [
+      "AIAgricultureAssistant"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
       {
         "kind": "page",
         "sourceProject": "AIAgricultureAssistant",
@@ -11207,16 +12049,15 @@
   {
     "name": "Weekly Report",
     "canonicalKey": "report weekly",
-    "aliases": [
-      "Weekly Report Page"
-    ],
+    "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
-      "/WeeklyReportPage",
       "/ai/weekly-report",
+      "/ai/weekly-report?tool=weekly-report",
       "/weekly-report"
     ],
     "sourceProjects": [
@@ -11226,6 +12067,13 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAgricultureAssistant",
+        "path": "frontend/src/pages/WeeklyReportPage.jsx:54",
+        "route": "/ai/weekly-report?tool=weekly-report",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIAgricultureAssistant",
@@ -11246,7 +12094,26 @@
         "path": "frontend/src/pages/Dashboard.jsx:38",
         "route": "/ai/weekly-report",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
+      }
+    ]
+  },
+  {
+    "name": "Weekly Report Page",
+    "canonicalKey": "report weekly",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/WeeklyReportPage"
+    ],
+    "sourceProjects": [
+      "AIAgricultureAssistant"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
       {
         "kind": "page",
         "sourceProject": "AIAgricultureAssistant",
@@ -11331,6 +12198,32 @@
     ]
   },
   {
+    "name": "Workforce Management",
+    "canonicalKey": "workforce",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/Workforce"
+    ],
+    "sourceProjects": [
+      "AIMiningOperationsOptimizer"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIMiningOperationsOptimizer",
+        "path": "frontend/src/pages/Workforce.js:1",
+        "route": "/Workforce",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
     "name": "Workforce Record",
     "canonicalKey": "record workforce",
     "aliases": [],
@@ -11357,28 +12250,33 @@
   {
     "name": "Yield Prediction",
     "canonicalKey": "prediction yield",
-    "aliases": [
-      "Yield Prediction Page"
-    ],
+    "aliases": [],
     "kinds": [
+      "ai-page",
       "api",
       "page"
     ],
     "routes": [
-      "/YieldPredictionPage",
+      "/ai-center?tool=yield-prediction",
       "/ai/yield-prediction",
+      "/ai/yield-prediction?tool=yield-prediction",
       "/yield-prediction"
     ],
     "sourceProjects": [
       "AIAgricultureAssistant",
-      "AIYieldPredictionMarketIntel",
       "ai-low-pesticide-agriculture"
     ],
     "consolidatedFromApps": [
-      "agriculture-natural-resources/agriculture-assistant",
-      "agriculture-natural-resources/mineral-exploration-geology"
+      "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIAgricultureAssistant",
+        "path": "frontend/src/pages/YieldPredictionPage.jsx:45",
+        "route": "/ai/yield-prediction?tool=yield-prediction",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "api",
         "sourceProject": "AIAgricultureAssistant",
@@ -11401,32 +12299,18 @@
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
+        "kind": "ai-page",
+        "sourceProject": "ai-low-pesticide-agriculture",
+        "path": "frontend/src/components/AICenter.tsx:33",
+        "route": "/ai-center?tool=yield-prediction",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
         "kind": "api",
         "sourceProject": "ai-low-pesticide-agriculture",
         "path": "backend/routes/ai.js:62",
         "route": "/yield-prediction",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAgricultureAssistant",
-        "path": "frontend/src/pages/YieldPredictionPage.jsx",
-        "route": "/YieldPredictionPage",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIYieldPredictionMarketIntel",
-        "path": "backend/src/routes/ai.js:31",
-        "route": "/yield-prediction",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIYieldPredictionMarketIntel",
-        "path": "frontend/src/App.js:66",
-        "route": "/ai/yield-prediction",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
   },
