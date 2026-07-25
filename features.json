@@ -1,5 +1,135 @@
 [
   {
+    "name": "Acknowledge",
+    "canonicalKey": "acknowledge",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/acknowledge"
+    ],
+    "sourceProjects": [
+      "AIMiningOperationsOptimizer"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIMiningOperationsOptimizer",
+        "path": "backend/src/routes/alerts.js:73",
+        "route": "/:id/acknowledge",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Activity",
+    "canonicalKey": "activity",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/activity",
+      "/utility/activity"
+    ],
+    "sourceProjects": [
+      "ai-low-pesticide-agriculture"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "ai-low-pesticide-agriculture",
+        "path": "backend/routes/utility.js:108",
+        "route": "/activity",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "ai-low-pesticide-agriculture",
+        "path": "frontend/src/App.tsx:73",
+        "route": "/utility/activity",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "ai-low-pesticide-agriculture",
+        "path": "frontend/src/components/Layout.tsx:35",
+        "route": "/utility/activity",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Admin Page",
+    "canonicalKey": "admin",
+    "aliases": [
+      "Admin"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/AdminPage",
+      "/admin"
+    ],
+    "sourceProjects": [
+      "AIAgricultureAssistant"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAgricultureAssistant",
+        "path": "frontend/src/App.js:99",
+        "route": "/admin",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAgricultureAssistant",
+        "path": "frontend/src/pages/AdminPage.jsx",
+        "route": "/AdminPage",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Agriculture Advice",
+    "canonicalKey": "advice agriculture",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/agriculture-advice"
+    ],
+    "sourceProjects": [
+      "ai-low-pesticide-agriculture"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "ai-low-pesticide-agriculture",
+        "path": "backend/routes/applicationAi.js:11",
+        "route": "/agriculture-advice",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
     "name": "AI Beekeeper Mentor",
     "canonicalKey": "ai beekeeper mentor",
     "aliases": [
@@ -560,32 +690,6 @@
     ]
   },
   {
-    "name": "AI Results Page",
-    "canonicalKey": "ai results",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/AIResultsPage"
-    ],
-    "sourceProjects": [
-      "AIAgricultureAssistant"
-    ],
-    "consolidatedFromApps": [
-      "agriculture-natural-resources/agriculture-assistant"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIAgricultureAssistant",
-        "path": "frontend/src/pages/AIResultsPage.jsx",
-        "route": "/AIResultsPage",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      }
-    ]
-  },
-  {
     "name": "AI Swarm Risk Page",
     "canonicalKey": "ai risk swarm",
     "aliases": [],
@@ -796,110 +900,6 @@
     ]
   },
   {
-    "name": "Acknowledge",
-    "canonicalKey": "acknowledge",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/:id/acknowledge"
-    ],
-    "sourceProjects": [
-      "AIMiningOperationsOptimizer"
-    ],
-    "consolidatedFromApps": [
-      "agriculture-natural-resources/agriculture-assistant"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AIMiningOperationsOptimizer",
-        "path": "backend/src/routes/alerts.js:73",
-        "route": "/:id/acknowledge",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      }
-    ]
-  },
-  {
-    "name": "Activity",
-    "canonicalKey": "activity",
-    "aliases": [],
-    "kinds": [
-      "api",
-      "page"
-    ],
-    "routes": [
-      "/activity",
-      "/utility/activity"
-    ],
-    "sourceProjects": [
-      "ai-low-pesticide-agriculture"
-    ],
-    "consolidatedFromApps": [
-      "agriculture-natural-resources/agriculture-assistant"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "backend/routes/utility.js:108",
-        "route": "/activity",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:76",
-        "route": "/utility/activity",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/components/Layout.tsx:34",
-        "route": "/utility/activity",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      }
-    ]
-  },
-  {
-    "name": "Admin Page",
-    "canonicalKey": "admin",
-    "aliases": [
-      "Admin"
-    ],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/AdminPage",
-      "/admin"
-    ],
-    "sourceProjects": [
-      "AIAgricultureAssistant"
-    ],
-    "consolidatedFromApps": [
-      "agriculture-natural-resources/agriculture-assistant"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIAgricultureAssistant",
-        "path": "frontend/src/App.js:99",
-        "route": "/admin",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAgricultureAssistant",
-        "path": "frontend/src/pages/AdminPage.jsx",
-        "route": "/AdminPage",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      }
-    ]
-  },
-  {
     "name": "Alerts",
     "canonicalKey": "alert",
     "aliases": [
@@ -954,6 +954,13 @@
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
+        "kind": "page",
+        "sourceProject": "AIMiningOperationsOptimizer",
+        "path": "frontend/src/pages/AlertsPage.js",
+        "route": "/AlertsPage",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
         "kind": "api",
         "sourceProject": "AIFisheriesAquacultureManager",
         "path": "server/routes/sensors.js:86",
@@ -966,19 +973,12 @@
         "path": "backend/models/Alert.js",
         "route": "",
         "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIMiningOperationsOptimizer",
-        "path": "frontend/src/pages/AlertsPage.js",
-        "route": "/AlertsPage",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
     ]
   },
   {
     "name": "Alerts Summary",
-    "canonicalKey": "alerts summary",
+    "canonicalKey": "alert summary",
     "aliases": [],
     "kinds": [
       "api"
@@ -1133,13 +1133,6 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AIYieldPredictionMarketIntel",
-        "path": "backend/src/routes/routeFactory.js:157",
-        "route": "/:id/analyze",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AIFisheriesAquacultureManager",
         "path": "server/routes/fishStock.js:70",
         "route": "/:id/analyze",
@@ -1165,6 +1158,13 @@
         "path": "server/routes/weatherAnalysis.js:43",
         "route": "/analyze",
         "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "backend/src/routes/routeFactory.js:157",
+        "route": "/:id/analyze",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
   },
@@ -1272,17 +1272,17 @@
     ]
   },
   {
-    "name": "Assess",
-    "canonicalKey": "assess",
+    "name": "Apiary Readiness",
+    "canonicalKey": "apiary readiness",
     "aliases": [],
     "kinds": [
       "api"
     ],
     "routes": [
-      "/:id/assess"
+      "/apiary-readiness"
     ],
     "sourceProjects": [
-      "AIMiningOperationsOptimizer"
+      "AIBeekeepingApiary"
     ],
     "consolidatedFromApps": [
       "agriculture-natural-resources/agriculture-assistant"
@@ -1290,9 +1290,43 @@
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "AIMiningOperationsOptimizer",
-        "path": "backend/src/routes/environmentalCompliance.js:61",
-        "route": "/:id/assess",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "backend/routes/runtimeAi.js:9",
+        "route": "/apiary-readiness",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Approve",
+    "canonicalKey": "approve",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/plans/:id/approve"
+    ],
+    "sourceProjects": [
+      "AIAgricultureAssistant",
+      "AIBeekeepingApiary"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAgricultureAssistant",
+        "path": "backend/routes/operationsWorkflow.js:46",
+        "route": "/plans/:id/approve",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "backend/routes/apiaryWorkflow.js:35",
+        "route": "/plans/:id/approve",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
     ]
@@ -1368,6 +1402,32 @@
         "sourceProject": "AIMiningOperationsOptimizer",
         "path": "backend/src/routes/equipment.js:90",
         "route": "/auto-alerts",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Availability",
+    "canonicalKey": "availability",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/availability"
+    ],
+    "sourceProjects": [
+      "ai-low-pesticide-agriculture"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "ai-low-pesticide-agriculture",
+        "path": "backend/routes/fieldOperations.js:206",
+        "route": "/availability",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
     ]
@@ -1529,14 +1589,14 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:73",
+        "path": "frontend/src/App.tsx:70",
         "route": "/ai/beneficial-insects",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/components/Layout.tsx:28",
+        "path": "frontend/src/components/Layout.tsx:29",
         "route": "/ai/beneficial-insects",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
@@ -1562,14 +1622,14 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:84",
+        "path": "frontend/src/App.tsx:81",
         "route": "/audit/biocontrol-market",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/components/Layout.tsx:44",
+        "path": "frontend/src/components/Layout.tsx:45",
         "route": "/audit/biocontrol-market",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
@@ -1861,6 +1921,32 @@
     ]
   },
   {
+    "name": "Change Orders",
+    "canonicalKey": "change order",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/orders/:id/change-orders"
+    ],
+    "sourceProjects": [
+      "ai-low-pesticide-agriculture"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "ai-low-pesticide-agriculture",
+        "path": "backend/routes/fieldOperations.js:413",
+        "route": "/orders/:id/change-orders",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
     "name": "Classify",
     "canonicalKey": "classify",
     "aliases": [],
@@ -1901,7 +1987,6 @@
       "AIAquacultureFishFarm",
       "AIBeekeepingApiary",
       "AILivestockHealthMonitoring",
-      "AIMineralExplorationGeology",
       "AIMiningOperationsOptimizer",
       "AIWildlifeAntiPoachingOps"
     ],
@@ -1921,7 +2006,7 @@
       {
         "kind": "api",
         "sourceProject": "AIBeekeepingApiary",
-        "path": "backend/services/ai.js:62",
+        "path": "backend/services/ai.js:34",
         "route": "/api/v1/chat/completions",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
@@ -1963,30 +2048,9 @@
       {
         "kind": "api",
         "sourceProject": "AIMiningOperationsOptimizer",
-        "path": "backend/src/services/aiService.js:38",
-        "route": "/api/v1/chat/completions",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIMiningOperationsOptimizer",
         "path": "backend/src/services/yieldForecastService.js:30",
         "route": "/api/v1/chat/completions",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "backend/services/ai.js:65",
-        "route": "/api/v1/chat/completions",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIWildlifeAntiPoachingOps",
-        "path": "backend/services/ai.js:95",
-        "route": "/api/v1/chat/completions",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       },
       {
         "kind": "api",
@@ -2029,6 +2093,13 @@
         "path": "backend/routes/vision-health-monitor.js:29",
         "route": "/api/v1/chat/completions",
         "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "backend/services/ai.js:95",
+        "route": "/api/v1/chat/completions",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
   },
@@ -2139,14 +2210,14 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:85",
+        "path": "frontend/src/App.tsx:82",
         "route": "/audit/coop-heatmaps",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/components/Layout.tsx:45",
+        "path": "frontend/src/components/Layout.tsx:46",
         "route": "/audit/coop-heatmaps",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
@@ -2384,14 +2455,14 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:81",
+        "path": "frontend/src/App.tsx:78",
         "route": "/audit/crop-rotation",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/components/Layout.tsx:41",
+        "path": "frontend/src/components/Layout.tsx:42",
         "route": "/audit/crop-rotation",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
@@ -2463,16 +2534,30 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:93",
+        "path": "frontend/src/App.tsx:90",
         "route": "/custom-views",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/components/Layout.tsx:60",
+        "path": "frontend/src/components/Layout.tsx:61",
         "route": "/custom-views",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "frontend/src/App.js:144",
+        "route": "/custom-views",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AILivestockHealthMonitoring",
+        "path": "frontend/src/App.js:60",
+        "route": "/custom-views",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       },
       {
         "kind": "page",
@@ -2501,20 +2586,6 @@
         "path": "frontend/src/App.js:72",
         "route": "/custom-views",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "frontend/src/App.js:144",
-        "route": "/custom-views",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AILivestockHealthMonitoring",
-        "path": "frontend/src/App.js:60",
-        "route": "/custom-views",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       }
     ]
   },
@@ -2561,32 +2632,6 @@
     ]
   },
   {
-    "name": "Demo Credentials",
-    "canonicalKey": "credential demo",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/demo-credentials"
-    ],
-    "sourceProjects": [
-      "AIAgricultureAssistant"
-    ],
-    "consolidatedFromApps": [
-      "agriculture-natural-resources/agriculture-assistant"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AIAgricultureAssistant",
-        "path": "backend/routes/auth.js:301",
-        "route": "/demo-credentials",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      }
-    ]
-  },
-  {
     "name": "Detections",
     "canonicalKey": "detection",
     "aliases": [],
@@ -2606,7 +2651,7 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:63",
+        "path": "frontend/src/App.tsx:59",
         "route": "/detections",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
@@ -2648,14 +2693,14 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:72",
+        "path": "frontend/src/App.tsx:69",
         "route": "/ai/disease-early-warning",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/components/Layout.tsx:27",
+        "path": "frontend/src/components/Layout.tsx:28",
         "route": "/ai/disease-early-warning",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
@@ -2796,6 +2841,13 @@
       },
       {
         "kind": "page",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/pages/DiseaseOutbreaksPage.js",
+        "route": "/DiseaseOutbreaksPage",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "page",
         "sourceProject": "AIForestryTimberManagement",
         "path": "client/src/App.jsx:86",
         "route": "/ai/disease-outbreak",
@@ -2807,13 +2859,6 @@
         "path": "client/src/components/Sidebar.jsx:27",
         "route": "/ai/disease-outbreak",
         "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIBeekeepingApiary",
-        "path": "frontend/src/pages/DiseaseOutbreaksPage.js",
-        "route": "/DiseaseOutbreaksPage",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
     ]
   },
@@ -2837,7 +2882,7 @@
       {
         "kind": "api",
         "sourceProject": "AIAgricultureAssistant",
-        "path": "backend/server.js:146",
+        "path": "backend/server.js:148",
         "route": "/api/docs",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
@@ -2945,14 +2990,14 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:86",
+        "path": "frontend/src/App.tsx:83",
         "route": "/audit/drone-vision",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/components/Layout.tsx:46",
+        "path": "frontend/src/components/Layout.tsx:47",
         "route": "/audit/drone-vision",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
@@ -3365,6 +3410,7 @@
       "page"
     ],
     "routes": [
+      "/:id/export",
       "/ExportPage",
       "/export",
       "/smart-patrol/export",
@@ -3372,12 +3418,14 @@
     ],
     "sourceProjects": [
       "AIAgricultureAssistant",
+      "AILivestockHealthMonitoring",
       "AIMiningOperationsOptimizer",
       "AIWildlifeAntiPoachingOps",
       "ai-low-pesticide-agriculture"
     ],
     "consolidatedFromApps": [
       "agriculture-natural-resources/agriculture-assistant",
+      "agriculture-natural-resources/aquaculture-fish-farm",
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
@@ -3419,14 +3467,14 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:74",
+        "path": "frontend/src/App.tsx:71",
         "route": "/utility/export",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/components/Layout.tsx:33",
+        "path": "frontend/src/components/Layout.tsx:34",
         "route": "/utility/export",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
@@ -3443,6 +3491,13 @@
         "path": "frontend/src/pages/ExportPage.js",
         "route": "/ExportPage",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AILivestockHealthMonitoring",
+        "path": "backend/governance/router.js:63",
+        "route": "/:id/export",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       },
       {
         "kind": "api",
@@ -3558,14 +3613,14 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:87",
+        "path": "frontend/src/App.tsx:84",
         "route": "/audit/federated-weather",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/components/Layout.tsx:47",
+        "path": "frontend/src/components/Layout.tsx:48",
         "route": "/audit/federated-weather",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
@@ -3641,6 +3696,49 @@
     ]
   },
   {
+    "name": "Field Operations",
+    "canonicalKey": "field operation",
+    "aliases": [
+      "Field Operations Page"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/FieldOperationsPage",
+      "/field-operations"
+    ],
+    "sourceProjects": [
+      "ai-low-pesticide-agriculture"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "ai-low-pesticide-agriculture",
+        "path": "frontend/src/App.tsx:64",
+        "route": "/field-operations",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "ai-low-pesticide-agriculture",
+        "path": "frontend/src/components/Layout.tsx:20",
+        "route": "/field-operations",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "ai-low-pesticide-agriculture",
+        "path": "frontend/src/pages/FieldOperationsPage.tsx",
+        "route": "/FieldOperationsPage",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
     "name": "Field Summary",
     "canonicalKey": "field summary",
     "aliases": [],
@@ -3701,7 +3799,7 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:62",
+        "path": "frontend/src/App.tsx:58",
         "route": "/fields",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
@@ -3716,7 +3814,7 @@
   },
   {
     "name": "Fields Csv",
-    "canonicalKey": "csv fields",
+    "canonicalKey": "csv field",
     "aliases": [],
     "kinds": [
       "api"
@@ -3742,7 +3840,7 @@
   },
   {
     "name": "Fields Geo",
-    "canonicalKey": "fields geo",
+    "canonicalKey": "field geo",
     "aliases": [],
     "kinds": [
       "api"
@@ -3768,7 +3866,7 @@
   },
   {
     "name": "File Uploads Page",
-    "canonicalKey": "file uploads",
+    "canonicalKey": "file upload",
     "aliases": [],
     "kinds": [
       "page"
@@ -3921,7 +4019,7 @@
       {
         "kind": "api",
         "sourceProject": "AIAgricultureAssistant",
-        "path": "backend/routes/auth.js:177",
+        "path": "backend/routes/auth.js:184",
         "route": "/forgot-password",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
@@ -4332,8 +4430,34 @@
     ]
   },
   {
+    "name": "Gap Image Upload",
+    "canonicalKey": "gap image upload",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapImageUpload"
+    ],
+    "sourceProjects": [
+      "ai-low-pesticide-agriculture"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "ai-low-pesticide-agriculture",
+        "path": "frontend/src/pages/GapImageUpload.tsx",
+        "route": "/GapImageUpload",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
     "name": "Gap IOT Connectivity Phytos Indigo Ag",
-    "canonicalKey": "ag connectivity gap indigo iot phytos",
+    "canonicalKey": "ag connectivity gap indigo iot phyto",
     "aliases": [],
     "kinds": [
       "page"
@@ -4379,32 +4503,6 @@
         "sourceProject": "AIAgricultureAssistant",
         "path": "frontend/src/pages/GapIotSensorIngestionMoistureNpk.jsx",
         "route": "/GapIotSensorIngestionMoistureNpk",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      }
-    ]
-  },
-  {
-    "name": "Gap Image Upload",
-    "canonicalKey": "gap image upload",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/GapImageUpload"
-    ],
-    "sourceProjects": [
-      "ai-low-pesticide-agriculture"
-    ],
-    "consolidatedFromApps": [
-      "agriculture-natural-resources/agriculture-assistant"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/pages/GapImageUpload.tsx",
-        "route": "/GapImageUpload",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
     ]
@@ -4463,7 +4561,7 @@
   },
   {
     "name": "Gap Marketplace Bridge Grain Elevators Commodity",
-    "canonicalKey": "bridge commodity elevators gap grain marketplace",
+    "canonicalKey": "bridge commodity elevator gap grain marketplace",
     "aliases": [],
     "kinds": [
       "page"
@@ -4775,7 +4873,7 @@
   },
   {
     "name": "Gap Sustainability Scoring Carbon Credits Water",
-    "canonicalKey": "carbon credits gap scoring sustainability water",
+    "canonicalKey": "carbon credit gap scoring sustainability water",
     "aliases": [],
     "kinds": [
       "page"
@@ -5355,7 +5453,7 @@
       {
         "kind": "api",
         "sourceProject": "AIAgricultureAssistant",
-        "path": "backend/server.js:106",
+        "path": "backend/server.js:108",
         "route": "/api/health",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
@@ -5369,9 +5467,37 @@
       {
         "kind": "api",
         "sourceProject": "AIMiningOperationsOptimizer",
-        "path": "backend/src/server.js:117",
+        "path": "backend/src/server.js:123",
         "route": "/api/health",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "backend/server.js:32",
+        "route": "/api/health",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIFisheriesAquacultureManager",
+        "path": "server/index.js:21",
+        "route": "/api/health",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIForestryTimberManagement",
+        "path": "server/index.js:751",
+        "route": "/api/health",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AILivestockHealthMonitoring",
+        "path": "backend/server.js:108",
+        "route": "/api/health",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       },
       {
         "kind": "api",
@@ -5453,7 +5579,7 @@
       {
         "kind": "api",
         "sourceProject": "AICropDiseasePestDetection",
-        "path": "backend/server.js:747",
+        "path": "backend/server.js:727",
         "route": "/api/health",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       },
@@ -5467,51 +5593,23 @@
       {
         "kind": "api",
         "sourceProject": "AIMineralExplorationGeology",
-        "path": "backend/server.js:120",
+        "path": "backend/server.js:122",
         "route": "/api/health",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       },
       {
         "kind": "api",
         "sourceProject": "AIWildlifeAntiPoachingOps",
-        "path": "backend/server.js:49",
+        "path": "backend/server.js:27",
         "route": "/api/health",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       },
       {
         "kind": "api",
         "sourceProject": "AIYieldPredictionMarketIntel",
-        "path": "backend/src/server.js:17",
+        "path": "backend/src/server.js:26",
         "route": "/api/health",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIAquacultureFishFarm",
-        "path": "backend/server.js:30",
-        "route": "/api/health",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIFisheriesAquacultureManager",
-        "path": "server/index.js:96",
-        "route": "/api/health",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIForestryTimberManagement",
-        "path": "server/index.js:829",
-        "route": "/api/health",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AILivestockHealthMonitoring",
-        "path": "backend/server.js:108",
-        "route": "/api/health",
-        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       }
     ]
   },
@@ -5535,7 +5633,7 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:65",
+        "path": "frontend/src/App.tsx:61",
         "route": "/health-reports",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
@@ -5556,6 +5654,7 @@
       "api"
     ],
     "routes": [
+      "/cases/:id/history",
       "/farm-chat/history",
       "/history"
     ],
@@ -5568,6 +5667,7 @@
       "AIMineralExplorationGeology",
       "AIMiningOperationsOptimizer",
       "AIWildlifeAntiPoachingOps",
+      "AIYieldPredictionMarketIntel",
       "ai-low-pesticide-agriculture"
     ],
     "consolidatedFromApps": [
@@ -5795,20 +5895,6 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "backend/routes/ai.js:276",
-        "route": "/history",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIWildlifeAntiPoachingOps",
-        "path": "backend/routes/ai.js:569",
-        "route": "/history",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AIAquacultureFishFarm",
         "path": "backend/routes/ai.js:589",
         "route": "/history",
@@ -5939,6 +6025,41 @@
         "path": "backend/routes/vision-health-monitor.js:94",
         "route": "/history",
         "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "backend/routes/ai.js:276",
+        "route": "/history",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "backend/governance/routerFactory.js:154",
+        "route": "/cases/:id/history",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "backend/routes/ai.js:569",
+        "route": "/history",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "backend/governance/routerFactory.js:154",
+        "route": "/cases/:id/history",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIYieldPredictionMarketIntel",
+        "path": "backend/src/routes/ai.js:17",
+        "route": "/history",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
   },
@@ -6277,51 +6398,6 @@
     ]
   },
   {
-    "name": "IOT Sensor Summary",
-    "canonicalKey": "iot sensor summary",
-    "aliases": [
-      "IOT Sensor Summary Page"
-    ],
-    "kinds": [
-      "api",
-      "page"
-    ],
-    "routes": [
-      "/IotSensorSummaryPage",
-      "/ai/iot-sensor-summary",
-      "/iot-sensor-summary"
-    ],
-    "sourceProjects": [
-      "AIAgricultureAssistant"
-    ],
-    "consolidatedFromApps": [
-      "agriculture-natural-resources/agriculture-assistant"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AIAgricultureAssistant",
-        "path": "backend/routes/aiRoutes.js:1047",
-        "route": "/iot-sensor-summary",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAgricultureAssistant",
-        "path": "frontend/src/App.js:120",
-        "route": "/ai/iot-sensor-summary",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAgricultureAssistant",
-        "path": "frontend/src/pages/IotSensorSummaryPage.jsx",
-        "route": "/IotSensorSummaryPage",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      }
-    ]
-  },
-  {
     "name": "Identify",
     "canonicalKey": "identify",
     "aliases": [],
@@ -6367,14 +6443,14 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:88",
+        "path": "frontend/src/App.tsx:85",
         "route": "/audit/image-upload",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/components/Layout.tsx:48",
+        "path": "frontend/src/components/Layout.tsx:49",
         "route": "/audit/image-upload",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
@@ -6387,6 +6463,7 @@
       "Inspections Page"
     ],
     "kinds": [
+      "api",
       "navigation",
       "page"
     ],
@@ -6401,6 +6478,13 @@
       "agriculture-natural-resources/agriculture-assistant"
     ],
     "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "backend/routes/apiaryWorkflow.js:8",
+        "route": "/inspections",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
       {
         "kind": "navigation",
         "sourceProject": "AIBeekeepingApiary",
@@ -6464,14 +6548,17 @@
       "Inventory Page"
     ],
     "kinds": [
+      "api",
       "page"
     ],
     "routes": [
       "/InventoryPage",
-      "/inventory"
+      "/inventory",
+      "/resources/inventory"
     ],
     "sourceProjects": [
-      "AIMiningOperationsOptimizer"
+      "AIMiningOperationsOptimizer",
+      "ai-low-pesticide-agriculture"
     ],
     "consolidatedFromApps": [
       "agriculture-natural-resources/agriculture-assistant"
@@ -6496,6 +6583,13 @@
         "sourceProject": "AIMiningOperationsOptimizer",
         "path": "frontend/src/pages/Dashboard.js:147",
         "route": "/inventory",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai-low-pesticide-agriculture",
+        "path": "backend/routes/fieldOperations.js:231",
+        "route": "/resources/inventory",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
@@ -6527,6 +6621,51 @@
         "sourceProject": "AIMiningOperationsOptimizer",
         "path": "backend/src/models/InventoryItem.js",
         "route": "",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
+    "name": "IOT Sensor Summary",
+    "canonicalKey": "iot sensor summary",
+    "aliases": [
+      "IOT Sensor Summary Page"
+    ],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/IotSensorSummaryPage",
+      "/ai/iot-sensor-summary",
+      "/iot-sensor-summary"
+    ],
+    "sourceProjects": [
+      "AIAgricultureAssistant"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAgricultureAssistant",
+        "path": "backend/routes/aiRoutes.js:1047",
+        "route": "/iot-sensor-summary",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAgricultureAssistant",
+        "path": "frontend/src/App.js:120",
+        "route": "/ai/iot-sensor-summary",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAgricultureAssistant",
+        "path": "frontend/src/pages/IotSensorSummaryPage.jsx",
+        "route": "/IotSensorSummaryPage",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
     ]
@@ -6681,6 +6820,32 @@
         "sourceProject": "AIAgricultureAssistant",
         "path": "backend/routes/customViews.js:284",
         "route": "/irrigation-schedules",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Live",
+    "canonicalKey": "live",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/health/live"
+    ],
+    "sourceProjects": [
+      "ai-low-pesticide-agriculture"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "ai-low-pesticide-agriculture",
+        "path": "backend/server.js:22",
+        "route": "/health/live",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
     ]
@@ -6847,32 +7012,6 @@
     ]
   },
   {
-    "name": "Market Prices Page",
-    "canonicalKey": "market prices",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/MarketPricesPage"
-    ],
-    "sourceProjects": [
-      "AIBeekeepingApiary"
-    ],
-    "consolidatedFromApps": [
-      "agriculture-natural-resources/agriculture-assistant"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIBeekeepingApiary",
-        "path": "frontend/src/pages/MarketPricesPage.js",
-        "route": "/MarketPricesPage",
-        "originApp": "agriculture-natural-resources/agriculture-assistant"
-      }
-    ]
-  },
-  {
     "name": "Mine To Mill",
     "canonicalKey": "mill mine to",
     "aliases": [],
@@ -6918,15 +7057,41 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:89",
+        "path": "frontend/src/App.tsx:86",
         "route": "/audit/multi-tenant-farms",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/components/Layout.tsx:49",
+        "path": "frontend/src/components/Layout.tsx:50",
         "route": "/audit/multi-tenant-farms",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Mutations",
+    "canonicalKey": "mutation",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/offline/mutations"
+    ],
+    "sourceProjects": [
+      "ai-low-pesticide-agriculture"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "ai-low-pesticide-agriculture",
+        "path": "backend/routes/fieldOperations.js:454",
+        "route": "/offline/mutations",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
     ]
@@ -7005,14 +7170,14 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:90",
+        "path": "frontend/src/App.tsx:87",
         "route": "/audit/notifications",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/components/Layout.tsx:50",
+        "path": "frontend/src/components/Layout.tsx:51",
         "route": "/audit/notifications",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
@@ -7045,14 +7210,14 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:91",
+        "path": "frontend/src/App.tsx:88",
         "route": "/audit/offline-sync",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/components/Layout.tsx:51",
+        "path": "frontend/src/components/Layout.tsx:52",
         "route": "/audit/offline-sync",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
@@ -7145,7 +7310,7 @@
     ]
   },
   {
-    "name": "Order",
+    "name": "Orders",
     "canonicalKey": "order",
     "aliases": [],
     "kinds": [
@@ -7173,6 +7338,20 @@
         "kind": "api",
         "sourceProject": "ai-low-pesticide-agriculture",
         "path": "backend/routes/cf-biocontrol-marketplace.js:157",
+        "route": "/orders",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai-low-pesticide-agriculture",
+        "path": "backend/routes/fieldOperations.js:245",
+        "route": "/orders",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai-low-pesticide-agriculture",
+        "path": "backend/routes/fieldOperations.js:298",
         "route": "/orders",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
@@ -7384,14 +7563,14 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:78",
+        "path": "frontend/src/App.tsx:75",
         "route": "/audit/pest-photo-classifier",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/components/Layout.tsx:38",
+        "path": "frontend/src/components/Layout.tsx:39",
         "route": "/audit/pest-photo-classifier",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
@@ -7573,17 +7752,17 @@
       },
       {
         "kind": "page",
-        "sourceProject": "AICropDiseasePestDetection",
-        "path": "frontend/src/featureConfig.js:42",
-        "route": "/pests",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "page",
         "sourceProject": "AIAgricultureAssistant",
         "path": "frontend/src/pages/PestsPage.jsx",
         "route": "/PestsPage",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICropDiseasePestDetection",
+        "path": "frontend/src/featureConfig.js:42",
+        "route": "/pests",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
   },
@@ -8094,14 +8273,14 @@
       {
         "kind": "api",
         "sourceProject": "AIAgricultureAssistant",
-        "path": "backend/routes/auth.js:129",
+        "path": "backend/routes/auth.js:136",
         "route": "/profile",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "api",
         "sourceProject": "AIAgricultureAssistant",
-        "path": "backend/routes/auth.js:148",
+        "path": "backend/routes/auth.js:155",
         "route": "/profile",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
@@ -8150,6 +8329,32 @@
         "sourceProject": "ai-low-pesticide-agriculture",
         "path": "backend/routes/gap-ai-treatment-efficacy-score.js:191",
         "route": "/program",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Provider",
+    "canonicalKey": "provider",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/webhooks/:provider"
+    ],
+    "sourceProjects": [
+      "ai-low-pesticide-agriculture"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "ai-low-pesticide-agriculture",
+        "path": "backend/routes/fieldOperations.js:125",
+        "route": "/webhooks/:provider",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
     ]
@@ -8353,6 +8558,58 @@
     ]
   },
   {
+    "name": "Ready",
+    "canonicalKey": "ready",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/health/ready"
+    ],
+    "sourceProjects": [
+      "ai-low-pesticide-agriculture"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "ai-low-pesticide-agriculture",
+        "path": "backend/server.js:23",
+        "route": "/health/ready",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Reassign",
+    "canonicalKey": "reassign",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/orders/:id/reassign"
+    ],
+    "sourceProjects": [
+      "ai-low-pesticide-agriculture"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "ai-low-pesticide-agriculture",
+        "path": "backend/routes/fieldOperations.js:396",
+        "route": "/orders/:id/reassign",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
     "name": "Recent Events",
     "canonicalKey": "event recent",
     "aliases": [],
@@ -8398,7 +8655,7 @@
       {
         "kind": "api",
         "sourceProject": "AIAgricultureAssistant",
-        "path": "backend/routes/auth.js:285",
+        "path": "backend/routes/auth.js:287",
         "route": "/refresh-token",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
@@ -8426,6 +8683,32 @@
         "sourceProject": "AIMiningOperationsOptimizer",
         "path": "backend/src/routes/ai.js:199",
         "route": "/regulatory-incident-report",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
+    "name": "Replay",
+    "canonicalKey": "replay",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/provider-jobs/:id/replay"
+    ],
+    "sourceProjects": [
+      "ai-low-pesticide-agriculture"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "ai-low-pesticide-agriculture",
+        "path": "backend/routes/fieldOperations.js:484",
+        "route": "/provider-jobs/:id/replay",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
     ]
@@ -8481,6 +8764,32 @@
     ]
   },
   {
+    "name": "Reschedule",
+    "canonicalKey": "reschedule",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/orders/:id/reschedule"
+    ],
+    "sourceProjects": [
+      "ai-low-pesticide-agriculture"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "ai-low-pesticide-agriculture",
+        "path": "backend/routes/fieldOperations.js:378",
+        "route": "/orders/:id/reschedule",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
     "name": "Reset Password",
     "canonicalKey": "password reset",
     "aliases": [],
@@ -8500,7 +8809,7 @@
       {
         "kind": "api",
         "sourceProject": "AIAgricultureAssistant",
-        "path": "backend/routes/auth.js:211",
+        "path": "backend/routes/auth.js:215",
         "route": "/reset-password",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
@@ -8526,14 +8835,14 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:83",
+        "path": "frontend/src/App.tsx:80",
         "route": "/audit/residue-audit",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/components/Layout.tsx:43",
+        "path": "frontend/src/components/Layout.tsx:44",
         "route": "/audit/residue-audit",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
@@ -8568,14 +8877,14 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:70",
+        "path": "frontend/src/App.tsx:67",
         "route": "/ai/residue-risk",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/components/Layout.tsx:25",
+        "path": "frontend/src/components/Layout.tsx:26",
         "route": "/ai/residue-risk",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
@@ -8662,21 +8971,27 @@
   {
     "name": "Results",
     "canonicalKey": "result",
-    "aliases": [],
+    "aliases": [
+      "Result"
+    ],
     "kinds": [
       "api",
       "page"
     ],
     "routes": [
       "/ai/results",
+      "/integrations/:outboxId/result",
       "/results"
     ],
     "sourceProjects": [
       "AIAgricultureAssistant",
-      "AICropDiseasePestDetection"
+      "AICropDiseasePestDetection",
+      "AIForestryTimberManagement",
+      "AILivestockHealthMonitoring"
     ],
     "consolidatedFromApps": [
       "agriculture-natural-resources/agriculture-assistant",
+      "agriculture-natural-resources/aquaculture-fish-farm",
       "agriculture-natural-resources/mineral-exploration-geology"
     ],
     "evidence": [
@@ -8700,6 +9015,20 @@
         "path": "frontend/src/pages/Dashboard.jsx:41",
         "route": "/ai/results",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIForestryTimberManagement",
+        "path": "server/routes/governedFieldPlans.js:4",
+        "route": "/integrations/:outboxId/result",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AILivestockHealthMonitoring",
+        "path": "backend/governance/router.js:245",
+        "route": "/integrations/:outboxId/result",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       },
       {
         "kind": "api",
@@ -9047,14 +9376,14 @@
       {
         "kind": "api",
         "sourceProject": "AIForestryTimberManagement",
-        "path": "server/index.js:295",
+        "path": "server/index.js:216",
         "route": "/api/safety-incidents",
         "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       },
       {
         "kind": "api",
         "sourceProject": "AIForestryTimberManagement",
-        "path": "server/index.js:299",
+        "path": "server/index.js:220",
         "route": "/api/safety-incidents",
         "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       },
@@ -9153,14 +9482,14 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:77",
+        "path": "frontend/src/App.tsx:74",
         "route": "/admin/sample-data",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/components/Layout.tsx:56",
+        "path": "frontend/src/components/Layout.tsx:57",
         "route": "/admin/sample-data",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
@@ -9280,14 +9609,14 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:75",
+        "path": "frontend/src/App.tsx:72",
         "route": "/utility/search",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/components/Layout.tsx:32",
+        "path": "frontend/src/components/Layout.tsx:33",
         "route": "/utility/search",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
@@ -9302,7 +9631,7 @@
   },
   {
     "name": "Search Results Page",
-    "canonicalKey": "results search",
+    "canonicalKey": "result search",
     "aliases": [],
     "kinds": [
       "page"
@@ -9346,7 +9675,7 @@
       {
         "kind": "api",
         "sourceProject": "AIAgricultureAssistant",
-        "path": "backend/routes/auth.js:266",
+        "path": "backend/routes/auth.js:270",
         "route": "/send-verification",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
@@ -9372,14 +9701,14 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:79",
+        "path": "frontend/src/App.tsx:76",
         "route": "/audit/sensor-anomaly",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/components/Layout.tsx:39",
+        "path": "frontend/src/components/Layout.tsx:40",
         "route": "/audit/sensor-anomaly",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
@@ -9669,7 +9998,7 @@
       {
         "kind": "api",
         "sourceProject": "AIYieldPredictionMarketIntel",
-        "path": "backend/src/routes/ai.js:63",
+        "path": "backend/src/routes/ai.js:84",
         "route": "/soil-amendment",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       },
@@ -9711,14 +10040,14 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:71",
+        "path": "frontend/src/App.tsx:68",
         "route": "/ai/soil-health",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/components/Layout.tsx:26",
+        "path": "frontend/src/components/Layout.tsx:27",
         "route": "/ai/soil-health",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
@@ -9780,28 +10109,28 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:69",
+        "path": "frontend/src/App.tsx:66",
         "route": "/ai/spray-window",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:80",
+        "path": "frontend/src/App.tsx:77",
         "route": "/audit/spray-window",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/components/Layout.tsx:24",
+        "path": "frontend/src/components/Layout.tsx:25",
         "route": "/ai/spray-window",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/components/Layout.tsx:40",
+        "path": "frontend/src/components/Layout.tsx:41",
         "route": "/audit/spray-window",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
@@ -9945,7 +10274,7 @@
   },
   {
     "name": "Tailings Pond Risk Page",
-    "canonicalKey": "pond risk tailings",
+    "canonicalKey": "pond risk tailing",
     "aliases": [
       "Tailings Pond Risk"
     ],
@@ -9980,6 +10309,32 @@
     ]
   },
   {
+    "name": "Technicians",
+    "canonicalKey": "technician",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/resources/technicians"
+    ],
+    "sourceProjects": [
+      "ai-low-pesticide-agriculture"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "ai-low-pesticide-agriculture",
+        "path": "backend/routes/fieldOperations.js:213",
+        "route": "/resources/technicians",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
+      }
+    ]
+  },
+  {
     "name": "Terms",
     "canonicalKey": "term",
     "aliases": [],
@@ -10007,7 +10362,7 @@
   },
   {
     "name": "Terms Of Service Page",
-    "canonicalKey": "of service terms",
+    "canonicalKey": "of service term",
     "aliases": [],
     "kinds": [
       "page"
@@ -10051,7 +10406,7 @@
       {
         "kind": "api",
         "sourceProject": "AIAgricultureAssistant",
-        "path": "backend/routes/auth.js:247",
+        "path": "backend/routes/auth.js:251",
         "route": "/verify-email/:token",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
@@ -10081,14 +10436,14 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:82",
+        "path": "frontend/src/App.tsx:79",
         "route": "/audit/treatment-efficacy",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/components/Layout.tsx:42",
+        "path": "frontend/src/components/Layout.tsx:43",
         "route": "/audit/treatment-efficacy",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
@@ -10197,12 +10552,15 @@
   {
     "name": "Treatments",
     "canonicalKey": "treatment",
-    "aliases": [],
+    "aliases": [
+      "Treatments Page"
+    ],
     "kinds": [
       "navigation",
       "page"
     ],
     "routes": [
+      "/TreatmentsPage",
       "/treatments"
     ],
     "sourceProjects": [
@@ -10241,7 +10599,7 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:64",
+        "path": "frontend/src/App.tsx:60",
         "route": "/treatments",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
@@ -10254,10 +10612,10 @@
       },
       {
         "kind": "page",
-        "sourceProject": "AICropDiseasePestDetection",
-        "path": "frontend/src/featureConfig.js:118",
-        "route": "/treatments",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+        "sourceProject": "AIBeekeepingApiary",
+        "path": "frontend/src/pages/TreatmentsPage.js",
+        "route": "/TreatmentsPage",
+        "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "navigation",
@@ -10279,6 +10637,20 @@
         "path": "frontend/src/pages/Dashboard.js:10",
         "route": "/treatments",
         "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAquacultureFishFarm",
+        "path": "frontend/src/pages/TreatmentsPage.js",
+        "route": "/TreatmentsPage",
+        "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICropDiseasePestDetection",
+        "path": "frontend/src/featureConfig.js:118",
+        "route": "/treatments",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
   },
@@ -10385,7 +10757,7 @@
       {
         "kind": "api",
         "sourceProject": "AIBeekeepingApiary",
-        "path": "backend/routes/auth.js:76",
+        "path": "backend/routes/auth.js:53",
         "route": "/users",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
@@ -10398,22 +10770,8 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AIMineralExplorationGeology",
-        "path": "backend/routes/auth.js:78",
-        "route": "/users",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIWildlifeAntiPoachingOps",
-        "path": "backend/routes/auth.js:78",
-        "route": "/users",
-        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AIAquacultureFishFarm",
-        "path": "backend/routes/auth.js:78",
+        "path": "backend/routes/auth.js:55",
         "route": "/users",
         "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
       },
@@ -10423,6 +10781,20 @@
         "path": "backend/models/User.js",
         "route": "",
         "originApp": "agriculture-natural-resources/aquaculture-fish-farm"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMineralExplorationGeology",
+        "path": "backend/routes/auth.js:58",
+        "route": "/users",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIWildlifeAntiPoachingOps",
+        "path": "backend/routes/auth.js:57",
+        "route": "/users",
+        "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       }
     ]
   },
@@ -10620,7 +10992,7 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:67",
+        "path": "frontend/src/App.tsx:63",
         "route": "/weather",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
@@ -10767,14 +11139,14 @@
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/App.tsx:92",
+        "path": "frontend/src/App.tsx:89",
         "route": "/audit/weather-providers",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       },
       {
         "kind": "page",
         "sourceProject": "ai-low-pesticide-agriculture",
-        "path": "frontend/src/components/Layout.tsx:52",
+        "path": "frontend/src/components/Layout.tsx:53",
         "route": "/audit/weather-providers",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
       }
@@ -10913,11 +11285,8 @@
   {
     "name": "Workforce",
     "canonicalKey": "workforce",
-    "aliases": [
-      "Workforce Record"
-    ],
+    "aliases": [],
     "kinds": [
-      "model",
       "page"
     ],
     "routes": [
@@ -10958,7 +11327,24 @@
         "path": "frontend/src/pages/Workforce.js",
         "route": "/Workforce",
         "originApp": "agriculture-natural-resources/agriculture-assistant"
-      },
+      }
+    ]
+  },
+  {
+    "name": "Workforce Record",
+    "canonicalKey": "record workforce",
+    "aliases": [],
+    "kinds": [
+      "model"
+    ],
+    "routes": [],
+    "sourceProjects": [
+      "AIMiningOperationsOptimizer"
+    ],
+    "consolidatedFromApps": [
+      "agriculture-natural-resources/agriculture-assistant"
+    ],
+    "evidence": [
       {
         "kind": "model",
         "sourceProject": "AIMiningOperationsOptimizer",
@@ -11031,7 +11417,7 @@
       {
         "kind": "api",
         "sourceProject": "AIYieldPredictionMarketIntel",
-        "path": "backend/src/routes/ai.js:17",
+        "path": "backend/src/routes/ai.js:31",
         "route": "/yield-prediction",
         "originApp": "agriculture-natural-resources/mineral-exploration-geology"
       },
